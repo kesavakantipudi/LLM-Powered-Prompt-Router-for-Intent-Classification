@@ -1,0 +1,10 @@
+services:
+  prompt-router:
+    build: .
+    container_name: prompt-router
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./route_log.jsonl:/app/route_log.jsonl
